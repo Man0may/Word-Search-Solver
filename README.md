@@ -40,6 +40,8 @@ flowchart LR
     C -- not found --> E[Skip it]
     D --> B
     E --> B
+    D ~~~ P[" "]:::hidden ~~~ Q[" "]:::hidden
+    classDef hidden fill:none,stroke:none,color:transparent
 ```
 
 For each word, the solver goes through the grid cell by cell. From each cell it walks in all 8 directions and stops as soon as a letter doesn't match or it reaches the edge. It prints the first match it finds.
